@@ -6,6 +6,8 @@ The first tab is the Home tab, which holds all the categories/envelopes of your 
 
 The very top of the home screen has a category you can't delete: the "To Be Budgeted" tab. One can move money between any two categories, and they can also rename or delete each one. 
 
-The next tab is the accounts tab. 
+The next tab is the accounts tab. Similarly to the last tab, there is a plus button at the top which lets the user create a new account. The main difference here is that you can also specify a starting balance. When the user saves this, the balance is added to the "To Be Budgeted" area in the first tab. 
 
-Finally is the transactions tab.
+Again, you can edit or delete each account. Deleting it subtracts the balance from the "To Be Budgeted" area.
+
+Finally is the transactions tab. 
